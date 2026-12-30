@@ -1,0 +1,5 @@
+# Preserve the exact bytes referenced by the protocol hashes.
+/v3_repro_bundle/** -text
+/analysis/** -text
+/README.md -text
+/SHA256SUMS.txt -text

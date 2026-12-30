@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-12-29 16:37:12",
+  "purpose": "Pre-specified cross-closure-family stress test: standard kOmegaSST 14k reference vs SA W/U/P (Review C001)",
+  "script_sha256": "70f3573443b70af3c0210b00e50587482bbb3228c94040539ecc6dc4e20ecbf2",
+  "reference_model": "standard OpenFOAM kOmegaSST (cold start, Re_h=5600, U_b=0.028, tol=1e-11, bal=1e-8)",
+  "fitted_model": "SA neural closure in fixed 3D subspace S_3 initialized at WP2 (identical 3-round two-ball LM budget)",
+  "training_geometry": "a100 (80 velocity probes)",
+  "eval_geometries": [
+    "a075",
+    "a125"
+  ],
+  "reporting_commitment": "Report W, U, P rankings on 3.5k (RawFF, IncFF, L_L) and 14k (FF_H, frms_H, L_H), signed endpoint p/tau forces, G1/G2/G3 gates, and any solver failures transparently whether pairing succeeds or fails."
+}

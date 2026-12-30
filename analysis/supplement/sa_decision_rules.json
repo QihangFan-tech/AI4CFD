@@ -1,0 +1,26 @@
+{
+  "archive": "exp3c_v21_complete_delivery_20261227.zip",
+  "archive_sha256": "0abf8047023a16d7b4d914adb03b65f9599c2f29be4d2f0273d0331455098178",
+  "sources": {
+    "scripts/finalize_v21_stage2.py": {
+      "sha256": "012fd2f19c760e1a69f5ce493e6db96f5ed03722d3e640c7f507c8a41665e767",
+      "statements": {
+        "470": "ts = drv.DELTA_USEFUL + ui_s + uj_s + 2.0 * u_R0_sec",
+        "471": "tu = drv.DELTA_USEFUL + ui_u + uj_u + 2.0 * u_R0_sum"
+      }
+    },
+    "scripts/ph29_exp3c_v21_stage2_paired_bias_2x2_resume.py": {
+      "sha256": "f6e4ebcd288df4bafe5131d9fd5784055cac2b5175ca013aa04e98a1e36b0357",
+      "statements": {
+        "58": "GLOBAL_CAP = 0.60",
+        "62": "DELTA_USEFUL = 1.0e-4",
+        "64": "GATE_GLOBAL_CAP_FRAC = 0.999",
+        "65": "GATE_RMS_TRAIN_MULT = 3.0",
+        "66": "GATE_BETA_MIN_REL_WP2 = 0.75",
+        "92": "g1_ok = (float(mu_global) == 0.0) and (float(c_norm) < GATE_GLOBAL_CAP_FRAC * GLOBAL_CAP)",
+        "94": "g2_ok = float(rms_train) <= rms_cap",
+        "96": "g3_ok = float(beta_min_train) >= bmin_floor"
+      }
+    }
+  }
+}

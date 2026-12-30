@@ -1,0 +1,283 @@
+{
+  "created_at": "2026-12-27 23:47:16",
+  "prereg_sha256": "cd6a6db5ccd471ce460c0e7c69cbbfe6ea1b4bbcb5b423af8b9abf0818c6d5de",
+  "arrays_sha256": "2d1964534380216182c2ee36770fc0de2a0bcb2f9d5c15e45d7d45817580f252",
+  "ledger": {
+    "n_jobs": 4,
+    "n_evals": 30,
+    "n_coarse": 16,
+    "n_strict": 14,
+    "max_flux_rel_err": 1.531803421297494e-16,
+    "max_Q_from_U_rel": 5.551115123125783e-15,
+    "max_relU_nom": 2.519312387673698e-09,
+    "max_relU_uc": 7.304734694108765e-11,
+    "elapsed_s": 6802.8
+  },
+  "uncorr_a100_only_14k": {
+    "model": "uncorr_a100_only",
+    "T_14k": -0.1589395181721025,
+    "T_3p5k": -0.16217948006171978,
+    "Delta_14k_minus_3p5k": 0.003239961889617282,
+    "signed_err_R0": 0.046670098350672484,
+    "L_14k_R0": 0.046670098350672484,
+    "G_14k_vs_WP2": -0.03171428731161252,
+    "CD_bottom_14k": {
+      "a075": 0.4357046399142865,
+      "a125": 0.35623488082823523
+    },
+    "err_CD_R0": {
+      "a075": -0.019959953894568006,
+      "a125": 0.0033750952807682366,
+      "mean_m": -0.008292429306899884,
+      "half_diff_q": 0.011667524587668121,
+      "pair_rms": 0.014314171782320214,
+      "ratio_vs_WP2_14k": 3.2654468543213437
+    },
+    "fullfield_vs_R0": {
+      "a075": {
+        "fullU_wrms": 0.01649774309147663,
+        "fullV_wrms": 0.004950579648298866,
+        "fullUV_comb": 0.01217956825931272
+      },
+      "a125": {
+        "fullU_wrms": 0.02163085475925525,
+        "fullV_wrms": 0.005418252164908785,
+        "fullUV_comb": 0.015767868184040197
+      },
+      "mean": 0.013973718221676458,
+      "ratio_vs_WP2_14k": 3.1596660530488965
+    },
+    "beta_min_14k": {
+      "a075": 0.9654587850437203,
+      "a125": 0.9278488727554413
+    },
+    "u_secant": 6.442593791788909e-09,
+    "u_endpoint_sum": 6.442593791788909e-09
+  },
+  "attribution_14k": {
+    "total_center_paired_vs_WP2": 0.01441524857448262,
+    "retrain_uncorr_vs_WP2": -0.03171428731161252,
+    "pure_pairing_effect_Uc_minus_Pc": 0.04612953588609514,
+    "extra_a050_over_Pc": 0.00026889784836758857,
+    "extra_a150_over_Pc": 0.00017844447091774907
+  },
+  "exact_signed_decomposition": {
+    "uncorr_a100_only": {
+      "B_3_ingrid": 0.0004676184850443965,
+      "S_3_obs_shift": 0.04370527391407708,
+      "D_X_mesh_transfer": 0.003239961889617282,
+      "D_star_ref_mesh": 0.0007427559380662752,
+      "D_X_minus_D_star": 0.002497205951551007,
+      "D_X_minus_D_W": 0.003068787021867303,
+      "T_3p5k_minus_R0": 0.0434301364610552,
+      "T_14k_minus_R0": 0.046670098350672484
+    },
+    "corr_a100_only": {
+      "B_3_ingrid": 0.0004676184850443965,
+      "S_3_obs_shift": -0.0005155080174850113,
+      "D_X_mesh_transfer": 0.0002500830059295467,
+      "D_star_ref_mesh": 0.0007427559380662752,
+      "D_X_minus_D_star": -0.0004926729321367285,
+      "D_X_minus_D_W": 7.890813817956754e-05,
+      "T_3p5k_minus_R0": -0.0007906454705068899,
+      "T_14k_minus_R0": -0.0005405624645773432
+    },
+    "corr_a050": {
+      "B_3_ingrid": 0.0006235890798489407,
+      "S_3_obs_shift": -0.0004610087221840198,
+      "D_X_mesh_transfer": 0.0008518401966111089,
+      "D_star_ref_mesh": 0.0007427559380662752,
+      "D_X_minus_D_star": 0.00010908425854483372,
+      "D_X_minus_D_W": 0.0006806653288611297,
+      "T_3p5k_minus_R0": -0.0005801755804013542,
+      "T_14k_minus_R0": 0.0002716646162097547
+    },
+    "corr_a150": {
+      "B_3_ingrid": 0.00019548768631327818,
+      "S_3_obs_shift": -0.0005943194036028832,
+      "D_X_mesh_transfer": 0.000779469661696286,
+      "D_star_ref_mesh": 0.0007427559380662752,
+      "D_X_minus_D_star": 3.67137236300108e-05,
+      "D_X_minus_D_W": 0.0006082947939463068,
+      "T_3p5k_minus_R0": -0.0011415876553558801,
+      "T_14k_minus_R0": -0.0003621179936595942
+    }
+  },
+  "certified_pairs_with_uc": [
+    {
+      "pair": "uncorr_a100_only - WP2",
+      "L_diff": 0.03171428731161252,
+      "thr_sec": 0.00010000705290059689,
+      "cert_sec": true,
+      "thr_sum": 0.00010001978550090432,
+      "cert_sum": true,
+      "margin_sum": 0.031614267526111614
+    },
+    {
+      "pair": "WP2 - uncorr_a100_only",
+      "L_diff": -0.03171428731161252,
+      "thr_sec": 0.00010000705290059689,
+      "cert_sec": false,
+      "thr_sum": 0.00010001978550090432,
+      "cert_sum": false,
+      "margin_sum": -0.03181430709711343
+    },
+    {
+      "pair": "uncorr_a100_only - corr_a100_only",
+      "L_diff": 0.04612953588609514,
+      "thr_sec": 0.00010001050893871924,
+      "cert_sec": true,
+      "thr_sum": 0.00010001925632109324,
+      "cert_sum": true,
+      "margin_sum": 0.046029516629774045
+    },
+    {
+      "pair": "uncorr_a100_only - corr_a050",
+      "L_diff": 0.04639843373446273,
+      "thr_sec": 0.00010001043164576942,
+      "cert_sec": true,
+      "thr_sum": 0.00010001917902814342,
+      "cert_sum": true,
+      "margin_sum": 0.04629841455543458
+    },
+    {
+      "pair": "uncorr_a100_only - corr_a150",
+      "L_diff": 0.04630798035701289,
+      "thr_sec": 0.00010001111297343038,
+      "cert_sec": true,
+      "thr_sum": 0.00010001986035580437,
+      "cert_sum": true,
+      "margin_sum": 0.04620796049665708
+    }
+  ],
+  "jobs_ledger": {
+    "eval14k_uncorr_a100_only_a075": {
+      "is_ucheck": false,
+      "n_coarse": 3,
+      "n_strict": 3,
+      "elapsed_s": 5082.77,
+      "accepted_token": {
+        "case": "/cfd/ph29_project/cases/exp3c_v21_14k_uc_control_20261227/jobs/eval14k_uncorr_a100_only_a075/calls/00006_strict_003",
+        "sha256": "b6435dc2b67418050a9f811e76fd93476c4a2a2ceed0956f338001966d2d4f3f"
+      },
+      "final": {
+        "stage": "strict",
+        "index": 3,
+        "time": "4442",
+        "f": 8.765872135016015e-06,
+        "Q_flow": 0.005700800001881364,
+        "U_bulk_crest": 0.02800000000924049,
+        "relU": 3.300175113344192e-10,
+        "CD_bottom": 0.4357046399142865,
+        "CD_top": 0.07779796552198799,
+        "minimal": 9.9897658e-12,
+        "total_norm2": 2.7242331e-11,
+        "flux_rel_err": 0.0,
+        "Q_from_U_rel": 3.3306690738754696e-15,
+        "eval_s": 551.26,
+        "token": {
+          "case": "/cfd/ph29_project/cases/exp3c_v21_14k_uc_control_20261227/jobs/eval14k_uncorr_a100_only_a075/calls/00006_strict_003",
+          "sha256": "b6435dc2b67418050a9f811e76fd93476c4a2a2ceed0956f338001966d2d4f3f"
+        }
+      },
+      "beta_min": 0.9654587850437203,
+      "obs80_sha256": "47d6ad6e7de4a2e0cbedf31df4495b2cb04ebb6ca6306f78e206c321bdea9e69"
+    },
+    "eval14k_uncorr_a100_only_a125": {
+      "is_ucheck": false,
+      "n_coarse": 4,
+      "n_strict": 4,
+      "elapsed_s": 5670.99,
+      "accepted_token": {
+        "case": "/cfd/ph29_project/cases/exp3c_v21_14k_uc_control_20261227/jobs/eval14k_uncorr_a100_only_a125/calls/00008_strict_004",
+        "sha256": "9023dadda89f45277c53bdd519c7413a8e6b00f15d11bec9e224cb0e06abbe82"
+      },
+      "final": {
+        "stage": "strict",
+        "index": 4,
+        "time": "1368",
+        "f": 6.145584566736418e-06,
+        "Q_flow": 0.005700799985637904,
+        "U_bulk_crest": 0.027999999929459254,
+        "relU": -2.519312387673698e-09,
+        "CD_bottom": 0.35623488082823523,
+        "CD_top": 0.08058785203850731,
+        "minimal": 9.9702012e-12,
+        "total_norm2": 1.9398338e-11,
+        "flux_rel_err": 0.0,
+        "Q_from_U_rel": 1.1102230246251565e-15,
+        "eval_s": 200.8,
+        "token": {
+          "case": "/cfd/ph29_project/cases/exp3c_v21_14k_uc_control_20261227/jobs/eval14k_uncorr_a100_only_a125/calls/00008_strict_004",
+          "sha256": "9023dadda89f45277c53bdd519c7413a8e6b00f15d11bec9e224cb0e06abbe82"
+        }
+      },
+      "beta_min": 0.9278488727554413,
+      "obs80_sha256": "f17e8e8adbc87285cb2b26555cc6147e9f227b3cc9bbb592c5d503e2d4c7161e"
+    },
+    "ucheck14k_uncorr_a100_only_a075": {
+      "is_ucheck": true,
+      "n_coarse": 5,
+      "n_strict": 3,
+      "elapsed_s": 6516.37,
+      "accepted_token": {
+        "case": "/cfd/ph29_project/cases/exp3c_v21_14k_uc_control_20261227/jobs/ucheck14k_uncorr_a100_only_a075/calls/00008_strict_003",
+        "sha256": "7fb9f8c566f87c504ad9af37daabf449cd74e27b329fc4413a1c6dbae2a377db"
+      },
+      "final": {
+        "stage": "strict",
+        "index": 3,
+        "time": "4414",
+        "f": 8.765872023824477e-06,
+        "Q_flow": 0.005700799999894154,
+        "U_bulk_crest": 0.027999999999480128,
+        "relU": -1.856686927219948e-11,
+        "CD_bottom": 0.4357046387882022,
+        "CD_top": 0.07779796557660151,
+        "minimal": 9.9754066e-13,
+        "total_norm2": 2.4255476e-12,
+        "flux_rel_err": 0.0,
+        "Q_from_U_rel": 3.552713678800501e-15,
+        "eval_s": 502.73,
+        "token": {
+          "case": "/cfd/ph29_project/cases/exp3c_v21_14k_uc_control_20261227/jobs/ucheck14k_uncorr_a100_only_a075/calls/00008_strict_003",
+          "sha256": "7fb9f8c566f87c504ad9af37daabf449cd74e27b329fc4413a1c6dbae2a377db"
+        }
+      },
+      "beta_min": 0.9654587850580567,
+      "obs80_sha256": "7aaac36ed3ab68e9d5cb9655a060e235a75eb7aee4131f454e547dfc21d1a74a"
+    },
+    "ucheck14k_uncorr_a100_only_a125": {
+      "is_ucheck": true,
+      "n_coarse": 4,
+      "n_strict": 4,
+      "elapsed_s": 6796.33,
+      "accepted_token": {
+        "case": "/cfd/ph29_project/cases/exp3c_v21_14k_uc_control_20261227/jobs/ucheck14k_uncorr_a100_only_a125/calls/00008_strict_004",
+        "sha256": "eb8f113146b9f97deb4ab579b3957634949954d876b80f440b30c07bd41e94e7"
+      },
+      "final": {
+        "stage": "strict",
+        "index": 4,
+        "time": "1312",
+        "f": 6.145584682189767e-06,
+        "Q_flow": 0.005700799999583572,
+        "U_bulk_crest": 0.027999999997954675,
+        "relU": -7.304734694108765e-11,
+        "CD_bottom": 0.35623488292344785,
+        "CD_top": 0.08058785227390386,
+        "minimal": 9.9862276e-13,
+        "total_norm2": 1.663081e-12,
+        "flux_rel_err": 0.0,
+        "Q_from_U_rel": 3.1086244689504383e-15,
+        "eval_s": 165.21,
+        "token": {
+          "case": "/cfd/ph29_project/cases/exp3c_v21_14k_uc_control_20261227/jobs/ucheck14k_uncorr_a100_only_a125/calls/00008_strict_004",
+          "sha256": "eb8f113146b9f97deb4ab579b3957634949954d876b80f440b30c07bd41e94e7"
+        }
+      },
+      "beta_min": 0.9278488673128634,
+      "obs80_sha256": "9acf398ed4b863bdcbd524fcc0a4e77f1c5d82053b583aae83d2886e30bbb072"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "created_at": "2026-12-28 15:34:56",
+  "purpose": "Timestamped supplemental analysis for evaluable 14k & 3.5k endpoints of in_s3 and out_s3 (Round-2 Review \u00a77)",
+  "script_sha256": "28d0cf5f23cce2f592fc8b7aca8160a637b02e574707c90156b7bdc28cba28a8",
+  "original_prereg_sha256": "79649fbe0c038d8aaeb8eebcc45accb1792710f9e59f6a5c2e6da758792fd2c0",
+  "original_summary_sha256": "9189c3e1724674df6cfbbcaaf0fb5581e0a68354387085aed7d2ff952dad58cd",
+  "original_4seed_status_preserved": "Original 4-complete-seed dual-grid analysis remains untouched; this addendum adds evaluable endpoints for both in_s3 and out_s3 under identical center-only protocol.",
+  "seeds_included": [
+    "in_s3",
+    "out_s3"
+  ],
+  "missing_coarse_ref_endpoints_preserved": [
+    "ref35k_in_s3_a075",
+    "ref35k_out_s3_a075"
+  ],
+  "evaluable_endpoints": [
+    "14k W, U, P secant error L_H, force RMS, FF, and pressure/shear error vs each seed's own 14k R0",
+    "3.5k U, P, M secant & FF vs 14k R0, frozen-weight D_X = T_H - T_L (pressure & shear split), T_H(U)-T_H(P) 3-part identity, and S_{X,3} = T_L(w_X) - T_L(w_M)",
+    "a100 pairing diagnostics & G1/G2/G3 training-side gates"
+  ],
+  "marked_missing_coarse_a075_unconverged": [
+    "B_3, E_LL, D_star, D_star_p, D_star_tau, D_X - D_star, and R1-dependent held-out velocity cross-terms"
+  ],
+  "reused_ref_tokens": {
+    "ref14k_in_s3_a100": {
+      "case": "/cfd/ph29_project/cases/exp3c_v21_6seed_multiref_a100_20261228/jobs/ref14k_in_s3_a100/calls/00005_strict_002",
+      "sha256": "049e0835ea00b1b3f77c7fb5c98e979e58d15697d22461e0d5546c7a50a54a46"
+    },
+    "ref14k_in_s3_a075": {
+      "case": "/cfd/ph29_project/cases/exp3c_v21_6seed_multiref_a100_20261228/jobs/ref14k_in_s3_a075/calls/00006_strict_003",
+      "sha256": "b1664762d3cb7e57cb253549c6954c6882d20a7ca54b3ddf8ccd8e10560b471a"
+    },
+    "ref14k_in_s3_a125": {
+      "case": "/cfd/ph29_project/cases/exp3c_v21_6seed_multiref_a100_20261228/jobs/ref14k_in_s3_a125/calls/00008_strict_004",
+      "sha256": "5c135b362ee49b30937354a3ef803ec5f323190be3ac6d32ac0d2a152f59b7e7"
+    },
+    "ref35k_in_s3_a100": {
+      "case": "/cfd/ph29_project/cases/exp3c_v21_6seed_multiref_a100_20261228/jobs/ref35k_in_s3_a100/calls/00005_strict_004",
+      "sha256": "4d40044f5d0961482db7a783a144564e5294e48a00a75065497898500d704ee8"
+    },
+    "ref14k_out_s3_a100": {
+      "case": "/cfd/ph29_project/cases/exp3c_v21_6seed_multiref_a100_20261228/jobs/ref14k_out_s3_a100/calls/00005_strict_002",
+      "sha256": "24a73c064119638cbe9561f03e25029a4b3dac9ba984b132ad1573ff345976ba"
+    },
+    "ref14k_out_s3_a075": {
+      "case": "/cfd/ph29_project/cases/exp3c_v21_6seed_multiref_a100_20261228/jobs/ref14k_out_s3_a075/calls/00006_strict_003",
+      "sha256": "ccf14d50a6a5f7755b00ad43415639bd1bd14bb604f3fd764b440c992b93e14b"
+    },
+    "ref14k_out_s3_a125": {
+      "case": "/cfd/ph29_project/cases/exp3c_v21_6seed_multiref_a100_20261228/jobs/ref14k_out_s3_a125/calls/00008_strict_004",
+      "sha256": "36bce2b2fb74a8336f40368af649e8c5bdc55a6ce550be31e596bb6a45e9ba65"
+    },
+    "ref35k_out_s3_a100": {
+      "case": "/cfd/ph29_project/cases/exp3c_v21_6seed_multiref_a100_20261228/jobs/ref35k_out_s3_a100/calls/00006_strict_004",
+      "sha256": "51cf764c08cd3524f7139e1f663b7b069fb401b3997ecf6933e72cadf9bf3201"
+    }
+  }
+}

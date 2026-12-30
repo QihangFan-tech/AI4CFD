@@ -1,0 +1,83 @@
+{
+  "created_at": "2026-12-27 21:53:59",
+  "purpose": "PH29 v2.1 14k U_c (uncorr_a100_only) counterfactual control: 2 nominal + 2 tight ucheck",
+  "script_sha256": "1a8de6493e09be68578f03205688531ca8df415d972c96b0038b99d22cbbbd2f",
+  "tier_b_summary_sha256": "2b805e990edfa1c52ad474082b2c987b07a51feccfad79bbb6a2b67e1c1561c8",
+  "tier_b_arrays_sha256": "508c8bf4e15f53d6ef0928dd8f43b151ad849d486d9add40d671f1990f37a265",
+  "reused_cold_wp2_14k_tokens": {
+    "a075": {
+      "case": "/cfd/ph29_project/cases/exp3c_v21_14k_frozen_eval_B_20261227/jobs/wp2_14k_a075/calls/00006_strict_003",
+      "sha256": "6a84c67c503799c51bc045356cfc9b5d5948048ed34b4f570a47fd151cd56428"
+    },
+    "a125": {
+      "case": "/cfd/ph29_project/cases/exp3c_v21_14k_frozen_eval_B_20261227/jobs/wp2_14k_a125/calls/00008_strict_004",
+      "sha256": "b89331a3355bc2ad9ccd97dc2de9f91702ae91b0f056a8dba6729b0fbfc4ac10"
+    }
+  },
+  "reused_r0_tokens": {
+    "ref14k_a075": {
+      "case": "/cfd/ph29_project/cases/exp3c_p2_step2b_phase1_ref14k_20261223/jobs/ref14k_a075/calls/00006_strict_003",
+      "sha256": "488a22e8e08bac3578e2a308beecc66e0336237db51f8add46382ee2e1702286"
+    },
+    "ref14k_a075_ucheck": {
+      "case": "/cfd/ph29_project/cases/exp3c_p2_step2b_phase1_ref14k_20261223/jobs/ref14k_a075_ucheck/calls/00005_strict_005",
+      "sha256": "af99f9fcb685f4ed08a75b5f49863196853bc35bb97df4116a880b356c81aad2"
+    },
+    "ref14k_a125_r2": {
+      "case": "/cfd/ph29_project/cases/exp3c_p2_step2b_phase1_ref14k_20261223/jobs/ref14k_a125_r2/calls/00006_strict_004",
+      "sha256": "b7ad2ceb96b78bc7794d097767359c1f8e6ca920ca018176d8d1d3ee56df49a3"
+    },
+    "ref14k_a125_ucheck": {
+      "case": "/cfd/ph29_project/cases/exp3c_p2_step2b_phase1_ref14k_20261223/jobs/ref14k_a125_ucheck/calls/00005_strict_005",
+      "sha256": "989b68c422e2bf539e564e57cedf94c96207becb3fe7defa6a343836bf8bd209"
+    }
+  },
+  "w_uncorr_a100_only": [
+    0.1569157496856618,
+    -0.0949737967871141,
+    0.3762739227080902,
+    -0.2023062572761819,
+    -0.2115739125701998,
+    -0.012938902572844774,
+    0.062117270249439624,
+    -0.07008793766016433,
+    0.04697359624074069,
+    -0.002296835271969118,
+    -0.08465983604532717,
+    -0.05305506770763774,
+    0.014757066043239878,
+    0.07163121604138631,
+    -0.005369913992410217,
+    0.06672091070070363,
+    0.09056170309587286,
+    -0.14588290693907197,
+    -1.3571737428540398,
+    0.24302512555986658,
+    0.07601584413245703,
+    0.5764938733028434
+  ],
+  "tolerances": {
+    "nominal": {
+      "coarse": [
+        1e-08,
+        1e-05
+      ],
+      "strict": [
+        1e-11,
+        1e-08
+      ]
+    },
+    "tight_ucheck": {
+      "coarse": [
+        1e-09,
+        1e-06
+      ],
+      "strict": [
+        1e-12,
+        5e-10
+      ],
+      "f_pert_rel_wp2_14k": 0.001
+    }
+  },
+  "note": "Offline counterfactual control only; historical R3-fix U_c remains rejected by G1/G2/G3 training-side gates."
+}
